@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""ctl-tally POINTS.csv [--area-table]: the count lines of a points list, printed rather than typed.
+Exits 1 if the terms do not sum to the rows or a type is unknown."""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "python"))
+from controls_pack import points  # noqa: E402
+
+
+def main(argv):
+    if len(argv) < 2 or argv[1] in ("-h", "--help"):
+        print(__doc__.strip())
+        return 0 if len(argv) > 1 else 2
+    try:
+        t = points.tally(points.read_rows(argv[1]))
+    except AssertionError as e:
+        print("ctl-tally: unknown point types %s" % (e,), file=sys.stderr)
+        return 1
+    lines = points.quotable(t)
+    print("\n".join(lines))
+    if "--area-table" in argv[2:]:
+        print()
+        print(points.area_table(t))
+    return 1 if "MISMATCH" in lines[1] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

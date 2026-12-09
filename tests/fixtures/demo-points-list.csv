@@ -1,0 +1,151 @@
+tag,description,subsystem,type,signal,range,units,failure_state,source_section
+FY-101,demo point 101,1 supply,AI,"from CTRL-801, computed",0-100,%,loss -> alarm,demo spec
+TE-102,demo point 102,1 supply,AI,"3-wire RTD, PT100",0-200,degC,loss -> alarm,demo spec
+WT-103,demo point 103,1 supply,AI,6-wire strain bridge,0-50,kg,loss -> alarm,demo spec
+TT-104,demo point 104,1 supply,AI,type-K TC,0-1200,degC,loss -> alarm,demo spec
+TT-105,demo point 105,1 supply,AI,RTD with 4-20 mA transmitter,0-150,degC,loss -> alarm,demo spec
+TE-106,demo point 106,1 supply,AI,PT1000 element,-20 to +80,degC,loss -> alarm,demo spec
+VT-107,demo point 107,1 supply,AI,IEPE accelerometer,0-50,g,loss -> alarm,demo spec
+PT-108,demo point 108,1 supply,AI,"4-20 mA, 16-bit",0-3000,psig,loss -> alarm,demo spec
+PT-109,demo point 109,1 supply,AI,log-linear 0-10 V,1e-4 to 1000,Torr,loss -> alarm,demo spec
+PDT-110,demo point 110,1 supply,AI,"0-10 V, 16-bit",-100 to +100,Torr,loss -> alarm,demo spec
+FV-111,demo point 111,1 supply,AO,0-10 V setpoint,0-100,%,loss -> alarm,demo spec
+SC-112,demo point 112,1 supply,AO,4-20 mA speed reference,0-60,Hz,loss -> alarm,demo spec
+ZS-113,demo point 113,1 supply,DI,force-guided mirror contact of K-1,open / closed,-,loss -> alarm,demo spec
+ZS-114,demo point 114,1 supply,DI,2 x 24 VDC status,open / closed,-,loss -> alarm,demo spec
+ST-115,demo point 115,1 supply,DI,"pulse input, high-speed counter",pulse 0-2 kHz,Hz,loss -> alarm,demo spec
+ZT-116,demo point 116,1 supply,DI,PSO window from the motion controller,-,-,loss -> alarm,demo spec
+ZS-117,demo point 117,1 supply,DI,PNP proximity,on / off,-,loss -> alarm,demo spec
+PSL-118,demo point 118,1 supply,DI,dry contact NC,trip 5 psig,psig,loss -> alarm,demo spec
+HS-119,demo point 119,1 supply,DI,momentary 24 VDC,pressed / released,-,loss -> alarm,demo spec
+XV-120,demo point 120,1 supply,DO,motor valve open/close,open / closed,-,loss -> alarm,demo spec
+TY-121,demo point 121,1 supply,DO,TTL fast output,-,-,loss -> alarm,demo spec
+XV-122,demo point 122,1 supply,DO,solenoid 24 VDC,open / closed,-,loss -> alarm,demo spec
+KY-123,demo point 123,1 supply,DO,relay coil,on / off,-,loss -> alarm,demo spec
+XS-124,demo safety input,1 supply,DI,2 NC to SR-911; 2 x 24 VDC status to controller,open / closed,-,de-energised,demo
+XS-125,demo safety input,1 supply,DI,dry contact to SR-911 + aux to controller,open / closed,-,de-energised,demo
+MFC-126,demo,1 supply,serial,fieldbus device,0-20,SLPM,-,demo
+AX-127,demo,1 supply,axis,motion bus axis,-,-,-,demo
+CAM-128,demo,1 supply,pc,camera on the supervisory PC,-,-,-,demo
+FQ-129,demo,1 supply,calc,totaliser in the controller,0-1e6,SL,-,demo
+XS-130,demo bus point,1 supply,bus,MFC-126 process data: status,-,-,-,demo
+FY-131,demo point 131,2 process,AI,"from CTRL-801, computed",0-100,%,loss -> alarm,demo spec
+TE-132,demo point 132,2 process,AI,"3-wire RTD, PT100",0-200,degC,loss -> alarm,demo spec
+WT-133,demo point 133,2 process,AI,6-wire strain bridge,0-50,kg,loss -> alarm,demo spec
+TT-134,demo point 134,2 process,AI,type-K TC,0-1200,degC,loss -> alarm,demo spec
+TT-135,demo point 135,2 process,AI,RTD with 4-20 mA transmitter,0-150,degC,loss -> alarm,demo spec
+TE-136,demo point 136,2 process,AI,PT1000 element,-20 to +80,degC,loss -> alarm,demo spec
+VT-137,demo point 137,2 process,AI,IEPE accelerometer,0-50,g,loss -> alarm,demo spec
+PT-138,demo point 138,2 process,AI,"4-20 mA, 16-bit",0-3000,psig,loss -> alarm,demo spec
+PT-139,demo point 139,2 process,AI,log-linear 0-10 V,1e-4 to 1000,Torr,loss -> alarm,demo spec
+PDT-140,demo point 140,2 process,AI,"0-10 V, 16-bit",-100 to +100,Torr,loss -> alarm,demo spec
+FV-141,demo point 141,2 process,AO,0-10 V setpoint,0-100,%,loss -> alarm,demo spec
+SC-142,demo point 142,2 process,AO,4-20 mA speed reference,0-60,Hz,loss -> alarm,demo spec
+ZS-143,demo point 143,2 process,DI,force-guided mirror contact of K-1,open / closed,-,loss -> alarm,demo spec
+ZS-144,demo point 144,2 process,DI,2 x 24 VDC status,open / closed,-,loss -> alarm,demo spec
+ST-145,demo point 145,2 process,DI,"pulse input, high-speed counter",pulse 0-2 kHz,Hz,loss -> alarm,demo spec
+ZT-146,demo point 146,2 process,DI,PSO window from the motion controller,-,-,loss -> alarm,demo spec
+ZS-147,demo point 147,2 process,DI,PNP proximity,on / off,-,loss -> alarm,demo spec
+PSL-148,demo point 148,2 process,DI,dry contact NC,trip 5 psig,psig,loss -> alarm,demo spec
+HS-149,demo point 149,2 process,DI,momentary 24 VDC,pressed / released,-,loss -> alarm,demo spec
+XV-150,demo point 150,2 process,DO,motor valve open/close,open / closed,-,loss -> alarm,demo spec
+TY-151,demo point 151,2 process,DO,TTL fast output,-,-,loss -> alarm,demo spec
+XV-152,demo point 152,2 process,DO,solenoid 24 VDC,open / closed,-,loss -> alarm,demo spec
+KY-153,demo point 153,2 process,DO,relay coil,on / off,-,loss -> alarm,demo spec
+XS-154,demo safety input,2 process,DI,2 NC to SR-911; 2 x 24 VDC status to controller,open / closed,-,de-energised,demo
+XS-155,demo safety input,2 process,DI,dry contact to SR-911 + aux to controller,open / closed,-,de-energised,demo
+MFC-156,demo,2 process,serial,fieldbus device,0-20,SLPM,-,demo
+AX-157,demo,2 process,axis,motion bus axis,-,-,-,demo
+CAM-158,demo,2 process,pc,camera on the supervisory PC,-,-,-,demo
+FQ-159,demo,2 process,calc,totaliser in the controller,0-1e6,SL,-,demo
+XS-160,demo bus point,2 process,bus,MFC-156 process data: status,-,-,-,demo
+FY-161,demo point 161,3 chamber,AI,"from CTRL-801, computed",0-100,%,loss -> alarm,demo spec
+TE-162,demo point 162,3 chamber,AI,"3-wire RTD, PT100",0-200,degC,loss -> alarm,demo spec
+WT-163,demo point 163,3 chamber,AI,6-wire strain bridge,0-50,kg,loss -> alarm,demo spec
+TT-164,demo point 164,3 chamber,AI,type-K TC,0-1200,degC,loss -> alarm,demo spec
+TT-165,demo point 165,3 chamber,AI,RTD with 4-20 mA transmitter,0-150,degC,loss -> alarm,demo spec
+TE-166,demo point 166,3 chamber,AI,PT1000 element,-20 to +80,degC,loss -> alarm,demo spec
+VT-167,demo point 167,3 chamber,AI,IEPE accelerometer,0-50,g,loss -> alarm,demo spec
+PT-168,demo point 168,3 chamber,AI,"4-20 mA, 16-bit",0-3000,psig,loss -> alarm,demo spec
+PT-169,demo point 169,3 chamber,AI,log-linear 0-10 V,1e-4 to 1000,Torr,loss -> alarm,demo spec
+PDT-170,demo point 170,3 chamber,AI,"0-10 V, 16-bit",-100 to +100,Torr,loss -> alarm,demo spec
+FV-171,demo point 171,3 chamber,AO,0-10 V setpoint,0-100,%,loss -> alarm,demo spec
+SC-172,demo point 172,3 chamber,AO,4-20 mA speed reference,0-60,Hz,loss -> alarm,demo spec
+ZS-173,demo point 173,3 chamber,DI,force-guided mirror contact of K-1,open / closed,-,loss -> alarm,demo spec
+ZS-174,demo point 174,3 chamber,DI,2 x 24 VDC status,open / closed,-,loss -> alarm,demo spec
+ST-175,demo point 175,3 chamber,DI,"pulse input, high-speed counter",pulse 0-2 kHz,Hz,loss -> alarm,demo spec
+ZT-176,demo point 176,3 chamber,DI,PSO window from the motion controller,-,-,loss -> alarm,demo spec
+ZS-177,demo point 177,3 chamber,DI,PNP proximity,on / off,-,loss -> alarm,demo spec
+PSL-178,demo point 178,3 chamber,DI,dry contact NC,trip 5 psig,psig,loss -> alarm,demo spec
+HS-179,demo point 179,3 chamber,DI,momentary 24 VDC,pressed / released,-,loss -> alarm,demo spec
+XV-180,demo point 180,3 chamber,DO,motor valve open/close,open / closed,-,loss -> alarm,demo spec
+TY-181,demo point 181,3 chamber,DO,TTL fast output,-,-,loss -> alarm,demo spec
+XV-182,demo point 182,3 chamber,DO,solenoid 24 VDC,open / closed,-,loss -> alarm,demo spec
+KY-183,demo point 183,3 chamber,DO,relay coil,on / off,-,loss -> alarm,demo spec
+XS-184,demo safety input,3 chamber,DI,2 NC to SR-911; 2 x 24 VDC status to controller,open / closed,-,de-energised,demo
+XS-185,demo safety input,3 chamber,DI,dry contact to SR-911 + aux to controller,open / closed,-,de-energised,demo
+MFC-186,demo,3 chamber,serial,fieldbus device,0-20,SLPM,-,demo
+AX-187,demo,3 chamber,axis,motion bus axis,-,-,-,demo
+CAM-188,demo,3 chamber,pc,camera on the supervisory PC,-,-,-,demo
+FQ-189,demo,3 chamber,calc,totaliser in the controller,0-1e6,SL,-,demo
+XS-190,demo bus point,3 chamber,bus,MFC-186 process data: status,-,-,-,demo
+FY-191,demo point 191,4 controls,AI,"from CTRL-801, computed",0-100,%,loss -> alarm,demo spec
+TE-192,demo point 192,4 controls,AI,"3-wire RTD, PT100",0-200,degC,loss -> alarm,demo spec
+WT-193,demo point 193,4 controls,AI,6-wire strain bridge,0-50,kg,loss -> alarm,demo spec
+TT-194,demo point 194,4 controls,AI,type-K TC,0-1200,degC,loss -> alarm,demo spec
+TT-195,demo point 195,4 controls,AI,RTD with 4-20 mA transmitter,0-150,degC,loss -> alarm,demo spec
+TE-196,demo point 196,4 controls,AI,PT1000 element,-20 to +80,degC,loss -> alarm,demo spec
+VT-197,demo point 197,4 controls,AI,IEPE accelerometer,0-50,g,loss -> alarm,demo spec
+PT-198,demo point 198,4 controls,AI,"4-20 mA, 16-bit",0-3000,psig,loss -> alarm,demo spec
+PT-199,demo point 199,4 controls,AI,log-linear 0-10 V,1e-4 to 1000,Torr,loss -> alarm,demo spec
+PDT-200,demo point 200,4 controls,AI,"0-10 V, 16-bit",-100 to +100,Torr,loss -> alarm,demo spec
+FV-201,demo point 201,4 controls,AO,0-10 V setpoint,0-100,%,loss -> alarm,demo spec
+SC-202,demo point 202,4 controls,AO,4-20 mA speed reference,0-60,Hz,loss -> alarm,demo spec
+ZS-203,demo point 203,4 controls,DI,force-guided mirror contact of K-1,open / closed,-,loss -> alarm,demo spec
+ZS-204,demo point 204,4 controls,DI,2 x 24 VDC status,open / closed,-,loss -> alarm,demo spec
+ST-205,demo point 205,4 controls,DI,"pulse input, high-speed counter",pulse 0-2 kHz,Hz,loss -> alarm,demo spec
+ZT-206,demo point 206,4 controls,DI,PSO window from the motion controller,-,-,loss -> alarm,demo spec
+ZS-207,demo point 207,4 controls,DI,PNP proximity,on / off,-,loss -> alarm,demo spec
+PSL-208,demo point 208,4 controls,DI,dry contact NC,trip 5 psig,psig,loss -> alarm,demo spec
+HS-209,demo point 209,4 controls,DI,momentary 24 VDC,pressed / released,-,loss -> alarm,demo spec
+XV-210,demo point 210,4 controls,DO,motor valve open/close,open / closed,-,loss -> alarm,demo spec
+TY-211,demo point 211,4 controls,DO,TTL fast output,-,-,loss -> alarm,demo spec
+XV-212,demo point 212,4 controls,DO,solenoid 24 VDC,open / closed,-,loss -> alarm,demo spec
+KY-213,demo point 213,4 controls,DO,relay coil,on / off,-,loss -> alarm,demo spec
+XS-214,demo safety input,4 controls,DI,2 NC to SR-911; 2 x 24 VDC status to controller,open / closed,-,de-energised,demo
+XS-215,demo safety input,4 controls,DI,dry contact to SR-911 + aux to controller,open / closed,-,de-energised,demo
+MFC-216,demo,4 controls,serial,fieldbus device,0-20,SLPM,-,demo
+AX-217,demo,4 controls,axis,motion bus axis,-,-,-,demo
+CAM-218,demo,4 controls,pc,camera on the supervisory PC,-,-,-,demo
+FQ-219,demo,4 controls,calc,totaliser in the controller,0-1e6,SL,-,demo
+XS-220,demo bus point,4 controls,bus,MFC-216 process data: status,-,-,-,demo
+FY-221,demo point 221,5 safety,AI,"from CTRL-801, computed",0-100,%,loss -> alarm,demo spec
+TE-222,demo point 222,5 safety,AI,"3-wire RTD, PT100",0-200,degC,loss -> alarm,demo spec
+WT-223,demo point 223,5 safety,AI,6-wire strain bridge,0-50,kg,loss -> alarm,demo spec
+TT-224,demo point 224,5 safety,AI,type-K TC,0-1200,degC,loss -> alarm,demo spec
+TT-225,demo point 225,5 safety,AI,RTD with 4-20 mA transmitter,0-150,degC,loss -> alarm,demo spec
+TE-226,demo point 226,5 safety,AI,PT1000 element,-20 to +80,degC,loss -> alarm,demo spec
+VT-227,demo point 227,5 safety,AI,IEPE accelerometer,0-50,g,loss -> alarm,demo spec
+PT-228,demo point 228,5 safety,AI,"4-20 mA, 16-bit",0-3000,psig,loss -> alarm,demo spec
+PT-229,demo point 229,5 safety,AI,log-linear 0-10 V,1e-4 to 1000,Torr,loss -> alarm,demo spec
+PDT-230,demo point 230,5 safety,AI,"0-10 V, 16-bit",-100 to +100,Torr,loss -> alarm,demo spec
+FV-231,demo point 231,5 safety,AO,0-10 V setpoint,0-100,%,loss -> alarm,demo spec
+SC-232,demo point 232,5 safety,AO,4-20 mA speed reference,0-60,Hz,loss -> alarm,demo spec
+ZS-233,demo point 233,5 safety,DI,force-guided mirror contact of K-1,open / closed,-,loss -> alarm,demo spec
+ZS-234,demo point 234,5 safety,DI,2 x 24 VDC status,open / closed,-,loss -> alarm,demo spec
+ST-235,demo point 235,5 safety,DI,"pulse input, high-speed counter",pulse 0-2 kHz,Hz,loss -> alarm,demo spec
+ZT-236,demo point 236,5 safety,DI,PSO window from the motion controller,-,-,loss -> alarm,demo spec
+ZS-237,demo point 237,5 safety,DI,PNP proximity,on / off,-,loss -> alarm,demo spec
+PSL-238,demo point 238,5 safety,DI,dry contact NC,trip 5 psig,psig,loss -> alarm,demo spec
+HS-239,demo point 239,5 safety,DI,momentary 24 VDC,pressed / released,-,loss -> alarm,demo spec
+XV-240,demo point 240,5 safety,DO,motor valve open/close,open / closed,-,loss -> alarm,demo spec
+TY-241,demo point 241,5 safety,DO,TTL fast output,-,-,loss -> alarm,demo spec
+XV-242,demo point 242,5 safety,DO,solenoid 24 VDC,open / closed,-,loss -> alarm,demo spec
+KY-243,demo point 243,5 safety,DO,relay coil,on / off,-,loss -> alarm,demo spec
+XS-244,demo safety input,5 safety,DI,2 NC to SR-911; 2 x 24 VDC status to controller,open / closed,-,de-energised,demo
+XS-245,demo safety input,5 safety,DI,dry contact to SR-911 + aux to controller,open / closed,-,de-energised,demo
+MFC-246,demo,5 safety,serial,fieldbus device,0-20,SLPM,-,demo
+AX-247,demo,5 safety,axis,motion bus axis,-,-,-,demo
+CAM-248,demo,5 safety,pc,camera on the supervisory PC,-,-,-,demo
+FQ-249,demo,5 safety,calc,totaliser in the controller,0-1e6,SL,-,demo
+XS-250,demo bus point,5 safety,bus,MFC-246 process data: status,-,-,-,demo
