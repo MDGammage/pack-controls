@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""ctl-check-retired RETIRED.csv LIVE.csv:COLUMN [LIVE.csv:COLUMN ...]
+
+A retired name must not be live in any listed column, and a replacement must be live in one.
+RETIRED.csv has the columns name, status, replaced_by, source. A cell holding "a;b" is two names.
+Writes nothing. Exits 1 on any problem, naming each."""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "python"))
+from controls_pack import retired  # noqa: E402
+
+
+def main(argv):
+    if len(argv) < 3 or argv[1] in ("-h", "--help"):
+        print(__doc__.strip())
+        return 0 if len(argv) > 1 and argv[1] in ("-h", "--help") else 2
+    live = {}
+    for spec in argv[2:]:
+        path, _, col = spec.rpartition(":")
+        if not path:
+            print("ctl-check-retired: %r is not PATH:COLUMN" % spec, file=sys.stderr)
+            return 2
+        for row in retired.read_csv(path):
+            for name in (row.get(col) or "").split(";"):
+                retired.add_live(live, name, path)
+    rows = retired.read_csv(argv[1])
+    errors = retired.check(rows, live, argv[1])
+    for e in errors:
+        print("ctl-check-retired: " + e, file=sys.stderr)
+    if errors:
+        return 1
+    print("ctl-check-retired: %d retired names, none live; %d replacements, all live (%d live names read)"
+          % (len(rows), sum(1 for r in rows if r["replaced_by"].strip()), len(live)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

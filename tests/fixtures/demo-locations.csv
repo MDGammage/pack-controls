@@ -1,0 +1,127 @@
+name,unit,exits,electrical
+FY-101,cabinet,J-0,run 5.8 m to CAB-1
+TE-102,process head,J-1,run >= 7.8 m to CAB-1
+WT-103,panel,J-2,run about 3 m to CAB-1
+TT-104,skid,J-0,
+TT-105,cabinet,J-1,local
+TE-106,process head,J-2,run 5.8 m to CAB-1
+VT-107,panel,J-0,run >= 7.8 m to CAB-1
+PT-108,skid,J-1,run about 3 m to CAB-1
+PT-109,cabinet,J-2,
+PDT-110,process head,J-0,local
+FV-111,panel,J-1,run 5.8 m to CAB-1
+SC-112,skid,J-2,run >= 7.8 m to CAB-1
+ZS-113,cabinet,J-0,run about 3 m to CAB-1
+ZS-114,process head,J-1,
+ST-115,panel,J-2,local
+ZT-116,skid,J-0,run 5.8 m to CAB-1
+ZS-117,cabinet,J-1,run >= 7.8 m to CAB-1
+PSL-118,process head,J-2,run about 3 m to CAB-1
+HS-119,panel,J-0,
+XV-120,skid,J-1,local
+TY-121,cabinet,J-2,run 5.8 m to CAB-1
+XV-122,process head,J-0,run >= 7.8 m to CAB-1
+KY-123,panel,J-1,run about 3 m to CAB-1
+XS-124,cabinet,J-1; J-2,local
+XS-125,process head,J-1; J-2,run 5.8 m to CAB-1
+FY-131,process head,J-0,run >= 7.8 m to CAB-1
+TE-132,panel,J-1,run about 3 m to CAB-1
+WT-133,skid,J-2,
+TT-134,cabinet,J-0,local
+TT-135,process head,J-1,run 5.8 m to CAB-1
+TE-136,panel,J-2,run >= 7.8 m to CAB-1
+VT-137,skid,J-0,run about 3 m to CAB-1
+PT-138,cabinet,J-1,
+PT-139,process head,J-2,local
+PDT-140,panel,J-0,run 5.8 m to CAB-1
+FV-141,skid,J-1,run >= 7.8 m to CAB-1
+SC-142,cabinet,J-2,run about 3 m to CAB-1
+ZS-143,process head,J-0,
+ZS-144,panel,J-1,local
+ST-145,skid,J-2,run 5.8 m to CAB-1
+ZT-146,cabinet,J-0,run >= 7.8 m to CAB-1
+ZS-147,process head,J-1,run about 3 m to CAB-1
+PSL-148,panel,J-2,
+HS-149,skid,J-0,local
+XV-150,cabinet,J-1,run 5.8 m to CAB-1
+TY-151,process head,J-2,run >= 7.8 m to CAB-1
+XV-152,panel,J-0,run about 3 m to CAB-1
+KY-153,skid,J-1,
+XS-154,panel,J-1; J-2,local
+XS-155,skid,J-1; J-2,run 5.8 m to CAB-1
+FY-161,panel,J-0,run about 3 m to CAB-1
+TE-162,skid,J-1,
+WT-163,cabinet,J-2,local
+TT-164,process head,J-0,run 5.8 m to CAB-1
+TT-165,panel,J-1,run >= 7.8 m to CAB-1
+TE-166,skid,J-2,run about 3 m to CAB-1
+VT-167,cabinet,J-0,
+PT-168,process head,J-1,local
+PT-169,panel,J-2,run 5.8 m to CAB-1
+PDT-170,skid,J-0,run >= 7.8 m to CAB-1
+FV-171,cabinet,J-1,run about 3 m to CAB-1
+SC-172,process head,J-2,
+ZS-173,panel,J-0,local
+ZS-174,skid,J-1,run 5.8 m to CAB-1
+ST-175,cabinet,J-2,run >= 7.8 m to CAB-1
+ZT-176,process head,J-0,run about 3 m to CAB-1
+ZS-177,panel,J-1,
+PSL-178,skid,J-2,local
+HS-179,cabinet,J-0,run 5.8 m to CAB-1
+XV-180,process head,J-1,run >= 7.8 m to CAB-1
+TY-181,panel,J-2,run about 3 m to CAB-1
+XV-182,skid,J-0,
+KY-183,cabinet,J-1,local
+XS-184,cabinet,J-1; J-2,local
+XS-185,process head,J-1; J-2,run 5.8 m to CAB-1
+FY-191,skid,J-0,
+TE-192,cabinet,J-1,local
+WT-193,process head,J-2,run 5.8 m to CAB-1
+TT-194,panel,J-0,run >= 7.8 m to CAB-1
+TT-195,skid,J-1,run about 3 m to CAB-1
+TE-196,cabinet,J-2,
+VT-197,process head,J-0,local
+PT-198,panel,J-1,run 5.8 m to CAB-1
+PT-199,skid,J-2,run >= 7.8 m to CAB-1
+PDT-200,cabinet,J-0,run about 3 m to CAB-1
+FV-201,process head,J-1,
+SC-202,panel,J-2,local
+ZS-203,skid,J-0,run 5.8 m to CAB-1
+ZS-204,cabinet,J-1,run >= 7.8 m to CAB-1
+ST-205,process head,J-2,run about 3 m to CAB-1
+ZT-206,panel,J-0,
+ZS-207,skid,J-1,local
+PSL-208,cabinet,J-2,run 5.8 m to CAB-1
+HS-209,process head,J-0,run >= 7.8 m to CAB-1
+XV-210,panel,J-1,run about 3 m to CAB-1
+TY-211,skid,J-2,
+XV-212,cabinet,J-0,local
+KY-213,process head,J-1,run 5.8 m to CAB-1
+XS-214,panel,J-1; J-2,local
+XS-215,skid,J-1; J-2,run 5.8 m to CAB-1
+FY-221,cabinet,J-0,local
+TE-222,process head,J-1,run 5.8 m to CAB-1
+WT-223,panel,J-2,run >= 7.8 m to CAB-1
+TT-224,skid,J-0,run about 3 m to CAB-1
+TT-225,cabinet,J-1,
+TE-226,process head,J-2,local
+VT-227,panel,J-0,run 5.8 m to CAB-1
+PT-228,skid,J-1,run >= 7.8 m to CAB-1
+PT-229,cabinet,J-2,run about 3 m to CAB-1
+PDT-230,process head,J-0,
+FV-231,panel,J-1,local
+SC-232,skid,J-2,run 5.8 m to CAB-1
+ZS-233,cabinet,J-0,run >= 7.8 m to CAB-1
+ZS-234,process head,J-1,run about 3 m to CAB-1
+ST-235,panel,J-2,
+ZT-236,skid,J-0,local
+ZS-237,cabinet,J-1,run 5.8 m to CAB-1
+PSL-238,process head,J-2,run >= 7.8 m to CAB-1
+HS-239,panel,J-0,run about 3 m to CAB-1
+XV-240,skid,J-1,
+TY-241,cabinet,J-2,local
+XV-242,process head,J-0,run 5.8 m to CAB-1
+KY-243,panel,J-1,run >= 7.8 m to CAB-1
+XS-244,cabinet,J-1; J-2,local
+XS-245,process head,J-1; J-2,run 5.8 m to CAB-1
+untagged: demo gland,cabinet,,
