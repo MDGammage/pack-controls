@@ -8,7 +8,11 @@ industrial controls, with the skill that says how to use it and the tests that h
   - `ranges`: declared ranges read, test-point values printed without invented precision, and the
     resolution gate's band arithmetic;
   - `cables`: a field cable per hardwired point, classified by first-match rules the product supplies;
-  - `retired`: a retired name never comes back live.
+  - `retired`: a retired name never comes back live;
+  - `drawing`: the sheets themselves. An SVG sheet writer with a provenance legend and a title block,
+    ISA-5.1 instrument and P&ID symbols, IEC 60617-style electrical symbols, controls-network and
+    state-machine blocks, orthogonal routing and a text-collision checker. Pure Python. A product
+    sets its name, revision, generator path and datum note on a `Sheet` subclass.
 - `bin/`: `ctl-tally`, `ctl-check-retired`.
 - `skills/plc-controls/SKILL.md`: the rules, for the seats.
 - `tests/`: `python3 -m unittest discover -s tests -t .`. `tests/reference/` holds verbatim copies of
@@ -18,17 +22,17 @@ industrial controls, with the skill that says how to use it and the tests that h
 
 Where it came from: MCS v2's `controls/points-list/` (`point_types.py`, `resolution_gate.py`,
 `check_retired_names.py`), `controls/cable-schedule/gen_cables.py` and
-`docs/06-commissioning/gen_loop_checks.py`. What stays in MCS: its tags, limits, cable rules, landing
+`docs/06-commissioning/gen_loop_checks.py`, and (v0.2) `cad/drawlib.py`. What stays in MCS: its tags, limits, cable rules, landing
 rule, loop-check wording and every section it cites.
 
-Not yet in the pack: the P&ID and electrical symbol library (MCS's `cad/drawlib.py` and
-`cad/pid/pidlib.py`), which MCS's GA drawings share.
+`drawing` serves MCS's GA sheets and explainers too, not only its P&ID and electrical sheets. MCS's
+`cad/pid/pidlib.py` (its line-service palette and its sheet checks) stays MCS's.
 
 A product pins it in `.jig/config.toml`:
 
 ```toml
 [packs]
-controls = "v0.1.0"
+controls = "v0.2.0"
 ```
 
 Versions are tags `vX.Y.Z`. A tag is never moved.
