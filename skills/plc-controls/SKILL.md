@@ -1,6 +1,6 @@
 ---
 name: plc-controls
-description: How to keep a machine's controls design (points list, ranges, cables, loop checks, retired names) with pack-controls. Use when adding or changing a tag, a range, a limit, a cable rule or a retired name in a product that pins pack-controls.
+description: How to keep a machine's controls design (points list, ranges, cables, loop checks, retired names, P&ID and electrical sheets) with pack-controls. Use when adding or changing a tag, a range, a limit, a cable rule or a retired name in a product that pins pack-controls.
 ---
 
 # PLC and industrial controls, with pack-controls
@@ -25,6 +25,23 @@ against it. This pack holds the method. The product holds its data, its sources 
 - **A retired name stays retired.** Keep a cited list (name, status, replaced_by, source), and run
   `ctl-check-retired` against every machine-read place a name is live. Prose is not scanned.
 
+## Drawing the sheets
+
+`controls_pack.drawing` draws P&ID, electrical, network and state-machine sheets (and GA sheets) as
+SVG from a generator. Use it so that:
+- **every line says how settled it is.** Draw with a provenance class (`FROZEN`, `OWNED`, `WA`, `TBD`,
+  `NONE`). The title block carries the legend.
+- **every tag drawn is a points-list tag.** Each symbol records the tag it is given
+  (`drawn_tags(sheet)`). Check that list against the points list before the sheet is written.
+- **text never collides.** Turn tracking on (`Sheet(..., track_text=True)`) and fail the generator
+  on `assert_legible(sheet)`.
+- **the title block is the product's.** Subclass `Sheet` once, setting `PROJECT`, `REV`, `REV_DATE`,
+  `GENERATOR` and `DATUM_NOTE`. A sheet never says it is a fabrication drawing.
+
+Symbols take the sheet and page coordinates and return their named ports: `isa_*` (instruments),
+`pid_*` (valves, regulators, pumps, vessels, MFCs), `iec_*` (breakers, contactors, safety relay,
+drive with STO), `net_*`, `sm_*`. Join ports with `connector` or `route`.
+
 ## Point types
 
 | Type | What it is | Channels | Field cable | Loop check |
@@ -40,7 +57,7 @@ against it. This pack holds the method. The product holds its data, its sources 
 - `ctl-tally POINTS.csv [--area-table]`: the count lines and the per-area table.
 - `ctl-check-retired RETIRED.csv LIVE.csv:COLUMN ...`: the retired-names check.
 - Python, on `PYTHONPATH` in a seat's cycle: `controls_pack.points`, `.ranges`, `.cables`,
-  `.retired`.
+  `.retired`, `.drawing`.
 
 ## When the pack is wrong
 
